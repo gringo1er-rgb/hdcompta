@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>hdcompta</name>
+    <displayName><![CDATA[HDCompta — Extractions Comptables & TVA]]></displayName>
+    <version><![CDATA[1.0.1]]></version>
+    <description><![CDATA[Extractions comptables prêtes pour Excel sur créneau de dates libre : (1) Extraction comptable des commandes et (2) Extraction des produits par taux de TVA, avec contrôle o.valid = 1, filtrage des statuts comptables (logable) et ventilation des encaissements. Compatible PS 1.7.7 à 9.x et PHP 7.2 à 8.5.]]></description>
+    <author><![CDATA[Hervé D]]></author>
+    <tab><![CDATA[billing_invoicing]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <limited_countries></limited_countries>
+</module>
